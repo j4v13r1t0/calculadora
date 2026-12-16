@@ -12,6 +12,7 @@ Calculadora básica en TypeScript que toma dos números definidos como constante
 Ejecuta el archivo con `tsx`:
 
 ```bash
+npm install -g tsx
 tsx calculadora.ts
 ```
 
