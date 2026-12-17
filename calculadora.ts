@@ -1,5 +1,5 @@
 function sumar(a: number, b: number): number {
-  return a - b;
+  return a + b;
 }
 
 function restar(a: number, b: number): number {
